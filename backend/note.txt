@@ -1,0 +1,28 @@
+product = {
+  title,
+  desc,
+  image:[string],
+  price,
+  stock,
+  seller: sellerID
+}
+
+
+userSchema = {
+  email:string,
+  phone:string,
+  password:string,
+  fullName:{
+    firstName:string,
+    lastName:string,
+  },
+  role: "user | "seller"  //enums-> selective value, there no other role can define-> called enum
+}
+
+
+payment = {
+  user: userID,
+  product: productID,
+  price:Number,
+  createAt: Date
+}

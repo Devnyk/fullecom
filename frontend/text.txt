@@ -1,0 +1,25 @@
+/user/login = user login
+/user/reg. = user reg. page
+
+/seller/reg. = seller reg. page
+/seller/reg. = seller reg. page
+
+
+/ = show all the product in app
+
+/seller/dashborad = show all the sller product with inventaory details
+
+
+
+
+
+
+
+//phela context do full project ka - karn kya hae
+
+// kis tarike sae hae , kese karn ahe 
+
+// responive and mobile fist approach
+
+//backend part already develop kar chuka hu 
+//list the api - 
